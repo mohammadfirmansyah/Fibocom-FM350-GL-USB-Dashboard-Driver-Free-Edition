@@ -1,0 +1,20 @@
+name: An idea / Ide
+description: Suggest an improvement. Usulkan perbaikan.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What do you want to do? / Apa yang ingin Anda lakukan?
+      description: Describe the situation, not only the solution. / Ceritakan keadaannya, bukan hanya solusinya.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How could the app help? / Bagaimana aplikasi bisa membantu?
+  - type: textarea
+    id: today
+    attributes:
+      label: How do you do it today? / Bagaimana Anda melakukannya sekarang?
+      description: An AT command, another tool, or not at all. / Perintah AT, alat lain, atau belum bisa sama sekali.

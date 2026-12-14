@@ -1,0 +1,17 @@
+# Text files are stored with LF line endings (same as .editorconfig)
+* text=auto eol=lf
+
+# cmd.exe needs CRLF
+*.cmd text eol=crlf
+*.bat text eol=crlf
+
+# Signed MediaTek driver package: the catalog (.cat) signs these exact bytes,
+# so git must never convert line endings or touch them in any way
+internal/driverpkg/files/** binary
+
+# Binary assets
+*.png binary
+*.webp binary
+*.ico binary
+*.syso binary
+*.exe binary

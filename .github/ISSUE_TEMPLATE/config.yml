@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security problem / Masalah keamanan
+    url: https://github.com/mohammadfirmansyah/Fibocom-FM350-GL-USB-Dashboard-Driver-Free-Edition/security/advisories/new
+    about: Report it privately, not as an issue. / Laporkan secara pribadi, bukan sebagai isu.
+  - name: Questions and answers
+    url: https://github.com/mohammadfirmansyah/Fibocom-FM350-GL-USB-Dashboard-Driver-Free-Edition#questions-and-answers
+    about: Answers to the most common questions.
+  - name: Tanya jawab
+    url: https://github.com/mohammadfirmansyah/Fibocom-FM350-GL-USB-Dashboard-Driver-Free-Edition#tanya-jawab
+    about: Jawaban untuk pertanyaan yang paling sering muncul.

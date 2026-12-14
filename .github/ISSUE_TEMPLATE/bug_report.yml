@@ -1,0 +1,63 @@
+name: Something does not work / Ada yang tidak berjalan
+description: Report a problem with the app. Laporkan masalah pada aplikasi.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping. English or Indonesian, both are fine.
+        Terima kasih sudah membantu. Boleh dalam bahasa Inggris atau Indonesia.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened? / Apa yang terjadi?
+      description: Include the exact text of the message, if there was one. / Sertakan teks pesannya persis, bila ada.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can it be repeated? / Bagaimana mengulanginya?
+      placeholder: |
+        1.
+        2.
+        3.
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect? / Apa yang Anda harapkan?
+  - type: input
+    id: version
+    attributes:
+      label: App version / Versi aplikasi
+      description: Settings → App. / Pengaturan → Aplikasi.
+      placeholder: "2026.12.7"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version / Versi Windows
+      placeholder: Windows 11, build 26300
+    validations:
+      required: true
+  - type: input
+    id: modem
+    attributes:
+      label: Modem firmware and operator / Firmware modem dan operator
+      description: Diagnostics → Full check-up → Module. / Diagnostik → Pemeriksaan menyeluruh → Modul.
+      placeholder: 81600.0000.00.29.24.02_F30, Smartfren
+  - type: textarea
+    id: report
+    attributes:
+      label: Support report / Laporan dukungan
+      description: |
+        Diagnostics → Support report → Download report, then drop the file here. Identifiers and IP addresses are masked, messages are left out.
+        Diagnostik → Laporan dukungan → Unduh laporan, lalu seret berkasnya ke sini. Identitas dan alamat IP disamarkan, isi pesan tidak disertakan.
+  - type: checkboxes
+    id: private
+    attributes:
+      label: Before you send it / Sebelum mengirim
+      options:
+        - label: My text and pictures show no phone number, IMEI, ICCID or API key. / Teks dan gambar saya tidak menampilkan nomor telepon, IMEI, ICCID atau API key.
+          required: true

@@ -1,0 +1,78 @@
+name: My results / Hasil di tempat saya
+description: Tell others how the app runs with your operator, firmware and PC. Ceritakan hasilnya dengan operator, firmware dan PC Anda.
+title: "Results: "
+labels: [compatibility]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Good news counts as much as bad news: every report turns "not proven yet" into proof.
+        Kabar baik sama berharganya dengan kabar buruk: setiap laporan mengubah "belum terbukti" menjadi bukti.
+  - type: input
+    id: operator
+    attributes:
+      label: Operator and country / Operator dan negara
+      placeholder: Smartfren, Indonesia
+    validations:
+      required: true
+  - type: dropdown
+    id: network
+    attributes:
+      label: Network / Jaringan
+      multiple: true
+      options: [5G SA, 5G NSA, 4G, 3G]
+    validations:
+      required: true
+  - type: input
+    id: firmware
+    attributes:
+      label: Modem and firmware / Modem dan firmware
+      description: Diagnostics → Full check-up → Module. / Diagnostik → Pemeriksaan menyeluruh → Modul.
+      placeholder: FM350-GL-00, 81600.0000.00.29.24.02_F30
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version / Versi Windows
+      placeholder: Windows 10 22H2
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version / Versi aplikasi
+      placeholder: "2026.12.7"
+    validations:
+      required: true
+  - type: input
+    id: adapter
+    attributes:
+      label: USB adapter / Adaptor USB
+      placeholder: M.2 to USB 3.0 enclosure with external antennas
+  - type: checkboxes
+    id: works
+    attributes:
+      label: What works? / Apa yang berjalan?
+      options:
+        - label: Setup and the first connection / Pemasangan dan sambungan pertama
+        - label: It connects again after a restart / Tersambung lagi setelah PC dinyalakan ulang
+        - label: It repairs itself after a dropped connection / Pulih sendiri setelah koneksi putus
+        - label: Receiving SMS / Menerima SMS
+        - label: Sending SMS / Mengirim SMS
+        - label: USSD codes / Kode USSD
+        - label: Reading eSIM profiles / Membaca profil eSIM
+        - label: Downloading or switching an eSIM profile / Mengunduh atau mengganti profil eSIM
+        - label: Entering the SIM PIN / Memasukkan PIN SIM
+        - label: Locking bands or the network mode / Mengunci band atau mode jaringan
+        - label: A VPN on top of the modem / VPN di atas modem
+  - type: input
+    id: speed
+    attributes:
+      label: Speed test / Uji kecepatan
+      placeholder: 78 Mbps down, 19 Mbps up, 63 ms
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else? / Ada lagi?
+      description: What did not work, and what surprised you. No phone numbers, please. / Yang tidak berjalan dan yang mengejutkan Anda. Mohon tanpa nomor telepon.
